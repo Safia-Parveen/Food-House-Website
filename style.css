@@ -1,0 +1,367 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: #4b0082;
+
+}
+.container{
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+background-color: #e90b66;
+    justify-content: space-between;
+    gap: 10px;
+    
+
+    }
+.logo{
+ color: #FFFFFF ;
+    font-size: 1.9rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.logo{
+    transition:0.3s;
+}
+
+.logo:hover{
+    transform:scale(1.1);
+    color: #000;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    list-style: none;
+}
+nav ul a{
+    padding: 10px 10px;
+    cursor: pointer;
+    display: flex;
+justify-content: center;
+    transition:0.5s;
+    gap: 80px;
+    text-decoration: none;
+color: #ffffff;
+}
+nav ul li{
+    list-style: none;
+}
+nav ul li a{
+    transition: .5s;
+}
+    nav ul li a:hover{
+            transform:scale(1.1);
+
+        color: black;
+    
+}
+.icons{ 
+color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}.icons i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.icons i:hover{
+    transform:scale(1.4);
+    color:black;
+}
+button{
+    padding: 8px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color:#FFFFFF;
+    box-shadow: 0px 0px 2px gray;
+    cursor: pointer;
+    transition: 0.4s;
+    color: black;
+}
+   .container button:hover{
+    background: #4b0082;
+    color: white;
+}
+.hero{
+    text-align: center;
+    color: white;
+    padding:100px  ;
+
+}
+.hero h1{
+    font-weight: bold;
+    margin: 10px;
+}
+.hero h1:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+}
+
+.hero h2{
+    margin:16px;
+}
+.hero h2:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+
+}
+.hero button{
+    margin-left:  20px;
+
+}
+.menu h1{
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+.menu h1:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+    .card{
+        margin: 10px;
+        padding: 8px;
+       
+    background: #2c1b47;;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .3s;
+    cursor: pointer;
+    text-align: center;
+    color: #FFFFFF;box-shadow: 0 4px 15px rgba(255, 255, 255, 0.616);}
+   .card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+.card img{
+    width: 100%;
+    height: 200px;
+object-fit:cover;}
+
+.card h3{
+    margin: 10px;
+}
+.card h3:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+font-size: 1rem;
+}
+.card p{
+    margin: 10px;
+}
+.card h4{
+    padding: 10px;
+}
+ button:hover{
+    background: #e90b66;
+    color: white;
+}button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+.choose{
+    padding: 30px 60px;
+    text-align: center;
+}
+.choose h2{
+    margin: 10px;
+    color: #FFFFFF;
+}
+.choose h2:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+}
+
+.reviews{
+    padding: 40px 10px;
+    text-align: center;
+}.reviews h2{
+    padding: 10px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.reviews h2:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+}
+
+.reviews p{
+    color: #ffffff;
+    padding: 10px;
+
+}
+.contact{
+    height: 500px;
+    
+    padding: 60px 10px;
+    text-align: center;
+    transition: 0.5s;
+}
+.contact h2{
+    text-align: center;
+    color: #FFFFFF;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.contact h2:hover{
+    letter-spacing:3px;
+    transition:0.3s;
+
+}
+.contact button{
+    padding: 10px;
+}
+.contact:hover{
+        transform:translateY(-10px);
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; margin: 10px 40px;
+        padding: 16px;
+       
+    background: #2c1b47;;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: .3s;
+    cursor: pointer;
+    text-align: center;
+    color: #FFFFFF;box-shadow: 0 4px 15px rgba(255, 255, 255, 0.616);}
+form input{
+    margin: 10px;
+    color: #faf8f8;
+    padding: 10px;
+    border: 2px solid grey ;
+    border-radius: 10px;
+}
+form textarea{
+    color: #faf8f8;
+    padding: 10px;
+    border: 2px solid grey ;
+    border-radius: 10px;
+}
+form button{
+    padding: 10px;
+}
+
+.footer{
+        min-height:400px;
+
+    margin-top: 30px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #e90b66;
+    gap: 15px;
+    color: #faf8f8;
+    text-align: center;
+    transition: 0.5s;
+} .footer h2{
+    padding: 10px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.footer h2:hover{
+letter-spacing:3px;
+    transition:0.4s;
+    color: #000;
+
+}
+.social-icons a{
+    color: #faf8f8;
+    padding: 10px;
+}
+.social-icons i:hover{
+        transform:scale(1.4);
+
+transition:0.4s ;
+color: #000;
+}
+footer:hover{
+        transform:translateY(-10px);
+
+}
+#name:hover{
+    transform: scala(1.4);
+letter-spacing:2px;
+color: #000;
+
+}
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+    gap:15px;
+}
+
+.icons{
+    gap:20px;
+}
+
+.hero{
+    padding:60px 15px;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero h2{
+    font-size:1.2rem;
+}
+
+.choose{
+    padding:20px;
+}
+
+.contact{
+    padding:30px 15px;
+}
+
+form{
+max-width:600px;
+width:100%;
+margin:auto;
+}
+
+form input,
+form textarea{
+
+width:100%;
+}
+
+
+
+}
